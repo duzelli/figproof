@@ -1,7 +1,7 @@
 # `figproof`
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: AGPL v3](https://img.shields.io/badge/license-AGPLv3-blue.svg)](LICENSE)
 
 An offline tool to check scientific figures (`.pdf`, `.eps`, `.png`, `.tiff`, `.svg`, `.jpg`) for journal formatting rules and color-vision accessibility before submission.
 
@@ -39,13 +39,28 @@ Built-in profiles cover **Nature**, **Science**, **Cell**, **PLOS**, **PNAS**, *
 | `ACC-003` | Detects rainbow / `jet` colormaps (Crameri et al., 2020) via local hue continuity and lightness reversal. Does not flag `viridis`, `cividis`, `magma`, `plasma`, `inferno`, `RdBu`, or `coolwarm`. |
 | `ACC-004` | Contrast between data colors and background on discrete charts. |
 
-## Usage
+## Installation
 
 Requires Python 3.11+.
 
+Install directly from GitHub with `pip`:
 ```bash
+pip install git+https://github.com/duzelli/figproof.git
+```
+
+Or install as a standalone CLI tool with `uv`:
+```bash
+uv tool install git+https://github.com/duzelli/figproof.git
+```
+
+For local development:
+```bash
+git clone https://github.com/duzelli/figproof.git
+cd figproof
 uv sync --all-extras
 ```
+
+## Usage
 
 ### Check figures (`check`)
 ```bash
@@ -148,4 +163,4 @@ Open `examples/demo_proof_report.html` in a browser to see the normal, colorblin
 
 ## License
 
-MIT ([LICENSE](LICENSE))
+GNU AGPLv3 ([LICENSE](LICENSE))
