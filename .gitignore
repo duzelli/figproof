@@ -1,0 +1,30 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments & caches
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Generated demo & proofing outputs
+examples/demo_figures/
+examples/demo_audit.json
+examples/demo_proof_report.html
+figproof_sim/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
